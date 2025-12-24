@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Talaba dars jadvali</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h3>📚 Talaba dars jadvali (HEMIS)</h3>
+
+<label>Hafta</label>
+<input type="number" id="week" value="2937">
+
+<label>Semestr</label>
+<input type="number" id="semester" value="15">
+
+<button id="load">Jadvalni yuklash</button>
+
+<div id="status"></div>
+
+<table id="table">
+  <thead>
+    <tr>
+      <th>Fan</th>
+      <th>O‘qituvchi</th>
+      <th>Vaqt</th>
+      <th>Xona</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<button id="export">📥 Excelga yuklash</button>
+
+<script src="xlsx.full.min.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

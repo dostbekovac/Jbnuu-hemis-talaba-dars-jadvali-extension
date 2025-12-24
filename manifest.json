@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Talaba HEMIS dars jadvali",
+  "version": "1.0",
+  "description": "Streamlit o‘rniga Chrome extension",
+  "permissions": [],
+  "host_permissions": [
+    "https://student.jbnuu.uz/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
